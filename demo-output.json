@@ -1,0 +1,30 @@
+{
+  "/health": {
+    "total": 40,
+    "window_count": 40,
+    "window_5xx": 0,
+    "p50_us": 0,
+    "p95_us": 0,
+    "p99_us": 0,
+    "slowest": {
+      "request_id": 79,
+      "latency_us": 0,
+      "status": 200
+    },
+    "high_p95": false
+  },
+  "/query": {
+    "total": 40,
+    "window_count": 40,
+    "window_5xx": 4,
+    "p50_us": 1577,
+    "p95_us": 100297,
+    "p99_us": 100381,
+    "slowest": {
+      "request_id": 80,
+      "latency_us": 100381,
+      "status": 503
+    },
+    "high_p95": true
+  }
+}

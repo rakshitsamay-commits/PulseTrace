@@ -1,0 +1,8 @@
+.env*
+*.exe
+*.test
+*.out
+pulsetrace
+test-run.txt
+.vscode/
+.idea/
